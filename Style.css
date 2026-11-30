@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;   
+}
+
+
+.GameContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+.images{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.image1{
+    width: 600px;
+    height: 400px;
+    background-color: #c46e6e;
+}
+
+.image2{
+    width: 600px;
+    height: 400px;
+    background-color: #c46e6e;
+}
