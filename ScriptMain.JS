@@ -125,7 +125,7 @@ const Outrageousitems = [
 
 
 
-/* Liste d'items chere en array */
+/* Liste d'items reguliers en array */
 
 const Regularitems = [
     
