@@ -286,11 +286,39 @@ useEffect(() => {
 
 
 
-
+//section ou le html du site va. (à modifier en composants react plus tard)
 
 
   return (
     <>
+
+    
+  <h1>Higher or Lower ?</h1>
+  
+  <h2>Bienvue sur le jeu Higher or Lower !</h2>
+    <p>Vous serez présentée avec une série de duos d'objets. Pour chaque duo, vous devrez deviner si le deuxième objet a une valeur supérieure ou inférieure au premier. Bonne chance! </p>
+  
+
+  <div class = "GameContainer">
+
+    <div class = "images">
+
+          <div class = "image1" visible>
+            <img src="" alt="Image 1" />
+          </div>
+          
+          <div class = "image2 hidden">
+            <img src="" alt="Image2" />
+          </div>
+
+    </div>
+
+
+  </div>
+
+
+
+
 
     </>
   )
