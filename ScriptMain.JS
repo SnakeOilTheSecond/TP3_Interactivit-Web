@@ -119,3 +119,140 @@ const Outrageousitems = [
 
 
 ];
+
+
+
+
+
+
+/* Liste d'items chere en array */
+
+const Regularitems = [
+    
+
+{
+ name: "AspirateurDyson V15 Detect",
+    image: "image1.jpg",
+    description: "Un aspirateur sans fil haut de gamme de la marque Dyson, doté de la technologie de détection de poussière et d'une puissance d'aspiration exceptionnelle.",
+    price: " 1599 USD$",
+},
+
+
+
+{
+ name: "MacbookPro",
+    image: "image1.jpg",
+    description: "Un ordinateur portable haut de gamme d'Apple, équipé d'un processeur puissant, d'un écran Retina et d'une autonomie prolongée.",
+    price: " 1599 USD$",
+},
+
+
+{
+ name: "LGFridge",
+    image: "image1.jpg",
+    description: "Un réfrigérateur haut de gamme de la marque LG, connu pour sa qualité et son efficacité énergétique.",
+    price: " 2200 USD$",
+},
+
+
+{
+ name: "JohnDeereS100",
+    image: "image1.jpg",
+    description: "Un tracteur tondeuse de la marque John Deere, conçu pour les grandes surfaces.",
+    price: "2600 USD$",
+},
+
+
+{
+ name: "CentralAirConditioner",
+    image: "image1.jpg",
+    description: "L'installation complète d'un système de climatisation central pour une maison.",
+    price: " 55000 USD$",
+},
+
+
+{
+ name: "FullBathroomRenovation",
+    image: "image1.jpg",
+    description: "Rénovation complète d'une salle de bain, incluant la plomberie, les carreaux, les appareils sanitaires et l'éclairage.",
+    price: "12000 USD$",
+},
+
+
+{
+ name: "2026 Honda Civic Sedan",
+    image: "image1.jpg",
+    description: " La voiture iconique de Honda, connue pour sa fiabilité et son efficacité énergétique. Le modèle 2026 offre des améliorations en matière de technologie et de sécurité.",
+    price: " 24 250 USD$",
+},
+
+
+{
+ name: "IngroundSwimmingPool",
+    image: "image1.jpg",
+    description: "Installation moyenne d'une piscine creusée, incluant l'excavation, la plomberie, le revêtement et les finitions.",
+    price: " 45000 USD$",
+},
+
+
+{
+ name: "Ford F-150",
+    image: "image1.jpg",
+    description: "Le camion le plus vendu en Amérique du nord, construit par ford depuis 1948.",
+    price: " 55000 USD$",
+},
+
+
+{
+ name: "Un programme collégial de 4 ans",
+    image: "image1.jpg",
+    description: "Un programme collégial aux états-unis, incluant les frais de scolarité, le logement et les dépenses personnelles.",
+    price: "46000 USD$",
+},
+
+
+{
+ name: "CaterpillarMini",
+    image: "image1.jpg",
+    description: "Un mini excavateur  306 CR de la marque Caterpillar, idéal pour les petits projets de construction et d'aménagement paysager.",
+    price: " 98762,04 USD$",
+},
+
+
+{
+ name: "KenworthSemi",
+    image: "image1.jpg",
+    description: " un camion semi-remorque de 2026 de la marque Kenworth, conçu pour le transport longue distance",
+    price: "180 000 USD$",
+},
+
+
+{
+ name: "SchoolBus",
+    image: "image1.jpg",
+    description: "Un autobus IC Bus avec une capacité de 72 passagers et des  options de contrôle de stabilité électronique, utilisé pour le transport scolaire aux États-Unis.",
+    price: " 130 000 USD$",
+},
+
+
+{
+ name: "SingleFamilyHome",
+    image: "image1.jpg",
+    description: "Le prix moyen d'une maison unifamiliale aux États-Unis,",
+    price: "420 000 USD$",
+},
+
+
+{
+ name: "FireTruck",
+    image: "image1.jpg",
+    description: "La platforme Rosenbauer Commander 2026 ne possède pas de prix spécifique parce qu'il est construit sur mesure pour chaque département de pompiers. Le prix moyen d'un camion de pompier moderne aux États-Unis est d'environ sélève à 1000 000 USD$.",
+    price: " 1000 000 USD$",
+},
+
+];
+
+
+
+
+
