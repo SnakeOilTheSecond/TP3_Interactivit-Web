@@ -269,6 +269,14 @@ useEffect(() => {
   //changer le event listener pour un bouton.
   document.addEventListener("click", handleClick);
 
+  //refresh la page pour réinitialiser les items.
+  document.addEventListener("click", () => {
+    if (Regularitems.length === 0 || Outrageousitems.length === 0) {
+      window.location.reload();
+    }
+  }
+  );
+
   return () => {
     document.removeEventListener("click", handleClick);
   };
