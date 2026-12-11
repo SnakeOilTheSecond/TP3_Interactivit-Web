@@ -58,7 +58,7 @@ const Outrageousitems = [
 
 {
  name: "Fraises japonaises Bijin-Hime",
-    image: "src/ImagesTPweb/Bijin-Hime-strawberry-Okuda.jpg.webp",
+    image: "src/ImagesTPweb/Bijin-Hime-strawberry-Okuda-jpg.webp",
     description: "Une espèce de fraise japonaise surnommé Bijin-Hime, ou Belle Princesse. Elles peuvent atteindre la taille d'une pomme et sont cultivées avec beaucoup de rigueur, notamment dans des serres fermés avec un processus de sélection précis.",
     price: "4000 USD$"
 },
@@ -227,7 +227,7 @@ const Regularitems = [
 
 {
  name: "Maison Unifamilliale",
-    image: "src/ImagesTPweb/House.webp",
+    image: "src/ImagesTPweb/FamilyHome.webp",
     description: "Le prix moyen d'une maison unifamiliale aux États-Unis,",
     price: "420 000 USD$",
 },
@@ -248,8 +248,19 @@ export default function App() {
 // - Alexey - Placeholder pour la logique de selection aléatoire d'items réguliers et extravagants; en cliquant sur la page, un item régulier et un item extravagant seront affichés dans la console.
 useEffect(() => {
   function handleClick() {
+    //refresh la page pour réinitialiser les items. - Alexey
+    if (Regularitems.length === 0 || Outrageousitems.length === 0) {
+      window.location.reload();
+      return;
+    }
+
+
+    
     let randomIndexRegular = Math.floor(Math.random() * Regularitems.length);
     let randomIndexOutrageous = Math.floor(Math.random() * Outrageousitems.length);
+
+    const imageGauche = document.querySelector(".image1 img");
+    const ImageDroite = document.querySelector(".image2 img");
 
     console.log(Regularitems[randomIndexRegular].name);
     console.log(Outrageousitems[randomIndexOutrageous].name);
@@ -257,36 +268,25 @@ useEffect(() => {
     console.log("item enlevé: " + Regularitems[randomIndexRegular].name);
     console.log("item enlevé: " + Outrageousitems[randomIndexOutrageous].name);
 
-
-    const imageGauche = document.querySelector(".IMGGauche img");
-    const ImageDroite = document.querySelector(".IMGDroite img");
-
+    //changer les images dans le html - Alexey
+    imageGauche.src = Regularitems[randomIndexRegular].image;
+    ImageDroite.src = Outrageousitems[randomIndexOutrageous].image;
 
     // Supprimer l'élément sélectionné pour éviter les doublons - Alexey
     Regularitems.splice(randomIndexRegular, 1);
     Outrageousitems.splice(randomIndexOutrageous, 1);
-
-    
-
-
   }
+
+  // Appeler la fonction handleClick pour afficher les premiers items au chargement de la page - Alexey
+  handleClick();
+
   //changer le event listener pour un bouton. -Alexey
   document.addEventListener("click", handleClick);
-
-  //refresh la page pour réinitialiser les items. - Alexey
-  document.addEventListener("click", () => {
-    if (Regularitems.length === 0 || Outrageousitems.length === 0) {
-      window.location.reload();
-    }
-  }
-  );
 
   return () => {
     document.removeEventListener("click", handleClick);
   };
-}, 
-
-[]);
+}, []);
 
 
 
@@ -307,11 +307,11 @@ useEffect(() => {
 
     <div class = "images">
 
-          <div class = "IMGGauche">
+          <div class = "image1">
             <img src="" alt="Image 1" />
           </div>
           
-          <div class = "IMGDroite">
+          <div class = "image2">
             <img src="" alt="Image2" />
           </div>
          
