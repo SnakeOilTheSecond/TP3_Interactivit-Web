@@ -19,13 +19,15 @@
     gap: 20px;
 }
 
-
+.DescriptionItemRegular{
+    display: flexbox;
+}
 
 .image1 img,
 .image2 img{
      background-color: #c46e6e;
-    width: 100%;
-    height: 100%;
+    width: 60%;
+    height: 60%;
     object-fit: cover;
 }
 
