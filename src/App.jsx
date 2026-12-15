@@ -114,7 +114,7 @@ const Outrageousitems = [
 
 {
  name: "Croquette de poulet en forme de personnage d'Among Us",
-    image: "src/ImagesTPweb/AmongUsNugget.webp",
+    image: "src/ImagesTPweb/AmongusChickenNugget.webp",
     description: "Une croquette de poulet en forme de personnage du jeu vidéo 'Among Us'. La croquette était originaire d'un 'BTS Mean' McDonald's et mise en vente en 2021. ",
     price: "99 997 USD$",
     PriceValue: 99997,
