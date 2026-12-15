@@ -86,6 +86,9 @@ button:hover {
     max-width: 500px;
 }
 
+.image2 p{
+    text-align: right;
+}
 
 .image1 img,
 .image2 img{
@@ -142,6 +145,7 @@ h3{
 
 p{
     margin: 4rem;
+    
 }
 
 }
@@ -150,7 +154,7 @@ p{
 @media (width <= 300px) {
 .image1 img,
 .image2 img{
-     background-color: #c46e6e;
+     background-color: #c46e6e91;
     width: 150px;
     height: 100px;
     object-fit: cover;
