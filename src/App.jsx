@@ -1,4 +1,10 @@
 import { useEffect } from "react";
+import gsap from 'gsap'
+
+import { useGSAP } from "@gsap/react";
+
+gsap.registerPlugin(useGSAP);
+
 //import { Outrageousitems, Regularitems } from "./ScriptMain.JS";
 
 /* Liste d'items chere en array  - alexey*/
@@ -395,6 +401,23 @@ useEffect(() => {
     LowerButton.removeEventListener("click", CheckLower);
   };
 }, []);
+
+//animation fade in du titre et les boutons- Danny
+useGSAP(() => {
+        gsap.from(".Header", {
+          y: -50,
+          opacity: 0,
+          duration: 1
+     });
+  });
+
+  useGSAP(() => {
+        gsap.from("button", {
+          y: -50,
+          opacity: 0,
+          duration: 3
+     });
+  });
 
 
 
