@@ -7,6 +7,7 @@
 body{
     font-family: 'Dino';
     background-image: url(Images/Background.jpg);
+    background-size: cover;
 }
 
 .Header {
@@ -34,7 +35,6 @@ p{
     flex: auto;
     flex-wrap: wrap;
     align-items: center;
-    background-color: bisque;
 }
 
 *{
