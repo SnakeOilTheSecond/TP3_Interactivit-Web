@@ -158,6 +158,10 @@ p{
     
 }
 
+.DescriptionOutrageousItem{
+    font-size: 1rem;
+}
+
 .Images {
     max-width: 300px;
     margin: 14px;
