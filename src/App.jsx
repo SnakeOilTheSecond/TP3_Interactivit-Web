@@ -359,7 +359,7 @@ useEffect(() => {
     document.querySelector(".price2").textContent = currentOutrageousItem.price; // devoiler prix du outrageous.
     document.querySelector(".DescriptionOutrageousItem").textContent = currentOutrageousItem.description;
     document.querySelector(".DescriptionOutrageousItem").style.display = "block"; //montrer le bloc de description
-    setTimeout(handleClick, 5000); // refresh pour des nouveau items.
+    setTimeout(handleClick, 10000); // refresh pour des nouveau items.
   }
 
     //fonction pour gérer le clic sur le bouton "Plus bas!" - Alexey
@@ -380,7 +380,7 @@ useEffect(() => {
     document.querySelector(".DescriptionOutrageousItem").textContent = currentOutrageousItem.description; // montrer
     document.querySelector(".DescriptionOutrageousItem").style.display = "block"; //montrer le bloc de description
 
-    setTimeout(handleClick, 5000); // refresh pour des nouveau items, avec un timeout pour laisser voir le prix.. - Alexey
+    setTimeout(handleClick, 10000); // refresh pour des nouveau items, avec un timeout pour laisser voir le prix.. - Alexey
   }
 
 
