@@ -106,13 +106,14 @@ h1,h2{
 
 .DescriptionOutrageousItem{
     position: fixed;
-    top: 50%;
+    top: 30%;
     left: 50%;
     transform: translate(-50%);
       z-index: 1000;
-    background-color: rgba(78, 151, 127, 0.788);
+    background-color: #c46e6e;
     padding: 40px;
-    font-size: 20px;
+    font-size: 2rem;
+    box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.719)   ;
 }
 
 /*Version adapter*/
