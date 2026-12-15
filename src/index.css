@@ -16,7 +16,7 @@ body{
     flex: auto;
     flex-wrap: wrap;
     background-color: red;
-    background-image: url(Images/Header.png);
+    background-image: url(Images/Header.jpg);
     background-size: cover;
     font-size: 1rem;
 }
