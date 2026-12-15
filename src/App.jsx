@@ -419,6 +419,16 @@ useGSAP(() => {
      });
   });
 
+  //Animation - Alexy
+
+  useGSAP(() => {
+        gsap.from(".DescriptionOutrageousItem", {
+          y: -10,
+          opacity: 0,
+          duration: 1
+     });
+  });
+
 
 
 

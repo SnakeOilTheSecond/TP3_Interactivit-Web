@@ -21,6 +21,11 @@ body{
     font-size: 1rem;
 }
 
+p{
+    font-size: 2rem;
+    color: rgb(90, 101, 110);
+}
+
 .GameContainer {
     display: flex;
     justify-content: center;
@@ -29,7 +34,6 @@ body{
     flex-wrap: wrap;
     align-items: center;
     background-color: bisque;
-    margin: auto;
 }
 
 *{
@@ -38,6 +42,8 @@ body{
 }
 
 button {
+    display: flex;
+    flex-wrap: wrap;
     font-family: 'Dino';
     font-size: 35px;
     margin: auto;
@@ -66,27 +72,23 @@ button:hover {
   flex: auto;
   flex-wrap: wrap;
     gap: 150px;
-    margin: 100px;
+   
 }
 
 .DescriptionItemRegular{
     display: block;
 }
 
-.image1,
-.image2{
-    width: 40rem;
-    
-
-}
-
 
 .image1 img,
 .image2 img{
      background-color: #c46e6e;
-    width: 700px;
+     width: 100%;
+    max-width: 700px;
     height: 500px;
     object-fit: cover;
+    display: flex;
+    justify-content: center;
 }
 
 h1,h2{
@@ -100,6 +102,10 @@ h1,h2{
 .boutons{
     display: flex;
     justify-content: center;
+    flex-direction: column;
+    flex: auto;
+    flex-wrap: wrap;
+    align-items: center;
     gap: 20px;
     font-size: 35px;
 }
@@ -116,7 +122,52 @@ h1,h2{
     box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.719)   ;
 }
 
+
+
+
 /*Version adapter*/
-@media (width <= 300px) {
- 
+
+@media (width <=1000 ){
+
+p{
+    margin: 4rem;
 }
+
+}
+
+
+@media (width <= 300px) {
+.image1 img,
+.image2 img{
+     background-color: #c46e6e;
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    justify-self: center;
+    
+}
+
+.Images {
+    max-width: 300px;
+    margin: 14px;
+
+}
+
+p{
+    font-size: 1rem;
+    justify-content: center;
+}
+
+
+.boutons{
+    max-width: 300px;
+}
+
+
+.GameContainer {
+    max-width: 300px;
+
+}
+}
+
+
