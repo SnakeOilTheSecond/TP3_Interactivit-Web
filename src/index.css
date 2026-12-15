@@ -1,5 +1,11 @@
 /* Style Danny */
+@font-face {
+    font-family: 'Bird';
+    src: url(Fonts/buka_bird/Buka\ Bird.ttf);
+}
+
 .Header {
+    font-family: 'Bird';
     display: flex;
     justify-content: center;
     flex-direction: row;
@@ -20,7 +26,6 @@
     align-items: center;
     background-color: bisque;
     margin: auto;
-    height: 100vh;
 }
 
 *{
@@ -28,12 +33,17 @@
     padding: 0;   
 }
 
+
 /* style  alexey */
 
 .images{
     display: flex;
-    flex-direction: row;
+  justify-content: center;
+  flex-direction: row;
+  flex: auto;
+  flex-wrap: wrap;
     gap: 150px;
+    margin: 100px;
 }
 
 .DescriptionItemRegular{
@@ -68,7 +78,6 @@ h1,h2{
     display: flex;
     justify-content: center;
     gap: 20px;
-    margin-top: 20px;
 }
 
 .DescriptionOutrageousItem{
@@ -77,6 +86,6 @@ h1,h2{
     left: 50%;
     transform: translate(-50%);
       z-index: 1000;
-    background-color: rgba(127, 255, 212, 0.521);
+    background-color: rgba(78, 151, 127, 0.788);
     padding: 40px;
 }
