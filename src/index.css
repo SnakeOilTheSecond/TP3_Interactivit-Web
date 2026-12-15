@@ -1,12 +1,82 @@
+/* Style Danny */
 .Header {
-    position: relative;
     display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex: auto;
+    flex-wrap: wrap;
+    background-color: red;
+    background-image: url(Images/Header.png);
+    background-size: cover;
+    font-size: 1rem;
 }
 
 .GameContainer {
     display: flex;
-    position: relative;
-    flex-wrap: wrap;
     justify-content: center;
+    flex-direction: column;
+    flex: auto;
+    flex-wrap: wrap;
     align-items: center;
+    background-color: bisque;
+    margin: auto;
+    height: 100vh;
+}
+
+*{
+    margin: 0;
+    padding: 0;   
+}
+
+/* style  alexey */
+
+.images{
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+}
+
+.DescriptionItemRegular{
+    display: block;
+}
+
+.image1,
+.image2{
+    width: 40rem;
+    
+
+}
+
+
+.image1 img,
+.image2 img{
+     background-color: #c46e6e;
+    width: 700px;
+    height: 500px;
+    object-fit: cover;
+}
+
+h1,h2{
+    font-size: 50px;
+    color: #c46e6e;
+    margin-bottom: 20px;
+    text-align: center;
+  
+}
+
+.boutons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.DescriptionOutrageousItem{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%);
+      z-index: 1000;
+    background-color: rgba(127, 255, 212, 0.521);
+    padding: 40px;
 }
