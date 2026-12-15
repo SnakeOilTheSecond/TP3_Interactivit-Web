@@ -6,6 +6,7 @@
 
 body{
     font-family: 'Dino';
+    background-image: url(Images/Background.jpg);
 }
 
 .Header {
