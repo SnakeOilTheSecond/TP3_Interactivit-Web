@@ -275,7 +275,7 @@ const Regularitems = [
 
 export default function App() {
 
-// - Alexey - Placeholder pour la logique de selection aléatoire d'items réguliers et extravagants; en cliquant sur la page, un item régulier et un item extravagant seront affichés dans la console.
+// - Alexey - 
 useEffect(() => {
   //variable pour se rappeler des items sur l'écran. Sinon, le splice ne saura pas quel item a été affiché - Alexey
    let currentRegularItem = null ;
@@ -298,19 +298,15 @@ useEffect(() => {
     let randomIndexOutrageous = Math.floor(Math.random() * Outrageousitems.length);
 
 
-    //changement de differents elements HTML par JS
+    //changement de differents elements HTML par JS - alexey
     const imageGauche = document.querySelector(".image1 img");
     const ImageDroite = document.querySelector(".image2 img");
     const PrixGauche = document.querySelector(".price1");
     const PrixDroite = document.querySelector(".price2");
     const DescriptionRegular =  document.querySelector(".DescriptionItemRegular")
+    const DescriptionOutrageous = document.querySelector(".DescriptionOutrageousItem")
+    const titleOutrageous = document.querySelector(".NameOutrageous")
 
-
-    //console.log(Regularitems[randomIndexRegular].name);
-    //console.log(Outrageousitems[randomIndexOutrageous].name);
-
-    //console.log("item enlevé: " + Regularitems[randomIndexRegular].name);
-    //console.log("item enlevé: " + Outrageousitems[randomIndexOutrageous].name);
 
     //changer les images dans le html - Alexey
     imageGauche.src = Regularitems[randomIndexRegular].image;
@@ -320,6 +316,10 @@ useEffect(() => {
     PrixDroite.textContent = "???";
     //ajouter la description aux items de gauche.
     DescriptionRegular.textContent = Regularitems[randomIndexRegular].description;
+    //cacher le popup de description.
+    DescriptionOutrageous.style.display = "none";
+    titleOutrageous.textContent = Outrageousitems[randomIndexOutrageous].name;
+
 
 
     currentRegularItem = Regularitems[randomIndexRegular];
@@ -357,10 +357,10 @@ useEffect(() => {
        TexteResultat.textContent =" tu as Perdu..."                                                        //condition perte
     }
     document.querySelector(".price2").textContent = currentOutrageousItem.price; // devoiler prix du outrageous.
-    setTimeout(handleClick, 1500); // refresh pour des nouveau items.
+    document.querySelector(".DescriptionOutrageousItem").textContent = currentOutrageousItem.description;
+    document.querySelector(".DescriptionOutrageousItem").style.display = "block"; //montrer le bloc de description
+    setTimeout(handleClick, 5000); // refresh pour des nouveau items.
   }
-
-
 
     //fonction pour gérer le clic sur le bouton "Plus bas!" - Alexey
   function CheckLower() {
@@ -375,10 +375,13 @@ useEffect(() => {
        TexteResultat.textContent =" tu as Perdu..."                                                        //condition perte
     }
     document.querySelector(".price2").textContent = currentOutrageousItem.price; // devoiler prix du outrageous.
-    setTimeout(handleClick, 1500); // refresh pour des nouveau items, avec un timeout pour laisser voir le prix.. - Alexey
+
+
+    document.querySelector(".DescriptionOutrageousItem").textContent = currentOutrageousItem.description; // montrer
+    document.querySelector(".DescriptionOutrageousItem").style.display = "block"; //montrer le bloc de description
+
+    setTimeout(handleClick, 5000); // refresh pour des nouveau items, avec un timeout pour laisser voir le prix.. - Alexey
   }
-
-
 
 
 // ordre: "event a ecouter", fonction a executer  - Alexey
@@ -423,7 +426,11 @@ useEffect(() => {
           
           <div class = "image2">
             <img src="" alt="Image2" />
+            <h3 class="NameOutrageous"></h3>
             <p class="price2">???</p>
+            <p></p>
+            {/* popup a chaque fin de jeu */}
+            <p class= "DescriptionOutrageousItem"></p>
           </div>
          
     </div>
