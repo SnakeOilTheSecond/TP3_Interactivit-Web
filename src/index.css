@@ -1,11 +1,15 @@
 /* Style Danny */
 @font-face {
-    font-family: 'Bird';
-    src: url(Fonts/buka_bird/Buka\ Bird.ttf);
+    font-family: 'Dino';
+    src: url(Fonts/dinosaur_cake/Dinosaur\ Cake\ DEMO.otf);
+}
+
+body{
+    font-family: 'Dino';
 }
 
 .Header {
-    font-family: 'Bird';
+    font-family: 'Dino';
     display: flex;
     justify-content: center;
     flex-direction: row;
@@ -31,6 +35,19 @@
 *{
     margin: 0;
     padding: 0;   
+}
+
+button {
+    font-size: 35px;
+    margin: auto;
+  padding: 10px 30px;
+  background: #00000000;
+  text-decoration: none;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 8px;
+  width: fit-content;
+  transition: 0.7s
 }
 
 
@@ -78,6 +95,8 @@ h1,h2{
     display: flex;
     justify-content: center;
     gap: 20px;
+    padding: 1rem;
+    font-size: 35px;
 }
 
 .DescriptionOutrageousItem{
@@ -88,4 +107,7 @@ h1,h2{
       z-index: 1000;
     background-color: rgba(78, 151, 127, 0.788);
     padding: 40px;
+    font-size: 20px;
 }
+
+/*Version adapter*/
