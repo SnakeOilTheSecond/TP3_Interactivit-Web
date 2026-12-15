@@ -38,6 +38,7 @@ body{
 }
 
 button {
+    font-family: 'Dino';
     font-size: 35px;
     margin: auto;
   padding: 10px 30px;
@@ -50,6 +51,11 @@ button {
   transition: 0.7s
 }
 
+button:hover {
+    background-color: rgba(255, 0, 0, 0.281);
+    border: 2px solid red;
+    border-radius: 60px;
+}
 
 /* style  alexey */
 
@@ -95,7 +101,6 @@ h1,h2{
     display: flex;
     justify-content: center;
     gap: 20px;
-    padding: 1rem;
     font-size: 35px;
 }
 
@@ -111,3 +116,6 @@ h1,h2{
 }
 
 /*Version adapter*/
+@media (width <= 300px) {
+ 
+}
