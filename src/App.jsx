@@ -114,7 +114,7 @@ const Outrageousitems = [
 
 {
  name: "Croquette de poulet en forme de personnage d'Among Us",
-    image: "src/ImagesTPweb/AmongUsNugget.webp",
+    image: "src/ImagesTPweb/AmongusChickenNugget.webp",
     description: "Une croquette de poulet en forme de personnage du jeu vidéo 'Among Us'. La croquette était originaire d'un 'BTS Mean' McDonald's et mise en vente en 2021. ",
     price: "99 997 USD$",
     PriceValue: 99997,
@@ -407,13 +407,12 @@ useEffect(() => {
   return (
     <>
 
-    
-  <h1>Higher or Lower ?</h1>
-  
-  <h2>Bienvue sur le jeu Higher or Lower !</h2>
+  <div class = 'Header'>
+    <h1>Higher or Lower ?</h1>
+    <h2>Bienvue sur le jeu Higher or Lower !</h2>
     <p>Vous serez présentée avec une série de duos d'objets. Pour chaque duo, vous devrez deviner si le deuxième objet a une valeur supérieure ou inférieure au premier. Bonne chance! </p>
+  </div>
   
-
   <div class = "GameContainer">
 
     <div class = "images">
@@ -442,7 +441,7 @@ useEffect(() => {
               <p class="Points" >Points: 0</p>
 
           </div>
-  </div>
+    </div>
 
 
 
