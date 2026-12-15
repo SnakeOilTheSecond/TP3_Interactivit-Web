@@ -357,6 +357,13 @@ useEffect(() => {
       TexteResultat.textContent ="Gagné! Bravo :)"                                                 // condition de victoire
       Score++;
       TextePoint.textContent = "Points: " + Score;
+      useGSAP(() => {
+        gsap.from(".DescriptionOutrageousItem", {
+          y: -10,
+          opacity: 0,
+          duration: 1
+     });
+  });
     }
     else {
       //alert("You lost!");       
@@ -374,7 +381,13 @@ useEffect(() => {
       TexteResultat.textContent ="Gagné! Bravo :)"                                                 // condition de victoire
       Score++;
       TextePoint.textContent = "Points: " + Score;
-
+      useGSAP(() => {
+        gsap.from(".DescriptionOutrageousItem", {
+          y: -10,
+          opacity: 0,
+          duration: 1
+     });
+  });
     }
     else {
       //alert("You lost!");       
@@ -421,13 +434,13 @@ useGSAP(() => {
 
   //Animation - Alexy
 
-  useGSAP(() => {
-        gsap.from(".DescriptionOutrageousItem", {
-          y: -10,
-          opacity: 0,
-          duration: 1
-     });
-  });
+  // useGSAP(() => {
+  //       gsap.from(".DescriptionOutrageousItem", {
+  //         y: -10,
+  //         opacity: 0,
+  //         duration: 1
+  //    });
+  // });
 
 
 
