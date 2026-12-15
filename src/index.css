@@ -66,17 +66,23 @@ button:hover {
 /* style  alexey */
 
 .images{
-    display: flex;
-  justify-content: center;
+ 
   flex-direction: row;
   flex: auto;
   flex-wrap: wrap;
-    gap: 150px;
+    gap: 100px;
+     display: flex;
+    justify-content: center;
+    /* max-width: 500px; */
    
 }
 
 .DescriptionItemRegular{
     display: block;
+}
+
+.image1, .image2 {
+    max-width: 500px;
 }
 
 
@@ -85,10 +91,11 @@ button:hover {
      background-color: #c46e6e;
      width: 100%;
     max-width: 700px;
-    height: 500px;
+    max-height: 500px;
     object-fit: cover;
     display: flex;
     justify-content: center;
+    border-radius: 5%;
 }
 
 h1,h2{
@@ -123,7 +130,10 @@ h1,h2{
 }
 
 
+h3{
+    font-size: 2rem;
 
+}
 
 /*Version adapter*/
 
